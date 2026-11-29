@@ -3,20 +3,20 @@
  "quellen": {
   "offiziell": {
    "ausfaelle": 0,
-   "zuletztDaten": "2026-11-28"
+   "zuletztDaten": "2026-11-29"
   },
   "concertbuero": {
    "ausfaelle": 0,
-   "zuletztDaten": "2026-11-28"
+   "zuletztDaten": "2026-11-29"
   },
   "eventim": {
-   "ausfaelle": 11,
+   "ausfaelle": 12,
    "zuletztDaten": "2026-11-25",
    "stummSeit": "2026-11-25"
   },
   "reservix": {
    "ausfaelle": 0,
-   "zuletztDaten": "2026-11-28"
+   "zuletztDaten": "2026-11-29"
   }
  },
  "ausgaben": {
@@ -50,6 +50,6 @@
   "überspringen Home Programm Tickets Infos Einlassinfos Anfahrt Camping Ritteressen Die Burg Die Museen Mittelalter Markt Festival History Fotos Videos Facebook Instagram PROGRAMM Bands Einlass:",
   "überspringen Home Programm Tickets Infos Einlassinfos Anfahrt Camping Ritteressen Die Burg Die Museen Mittelalter Markt Festival History Fotos Videos Facebook Instagram TICKETS Vorverkauf 122 € (inkl."
  ],
- "tag": "2026-11-28",
- "letzterLauf": "2026-11-28T23:58:55.838Z"
+ "tag": "2026-11-29",
+ "letzterLauf": "2026-11-29T07:12:51.198Z"
 }
