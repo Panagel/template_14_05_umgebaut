@@ -1,23 +1,41 @@
 {
- "datum": "2026-11-30",
+ "datum": "2026-12-01",
  "meldungen": [
   {
-   "typ": "verfuegbar",
-   "shop": "reichelt",
-   "url": "https://www.reichelt.de/de/de/shop/produkt/3d_drucker_bambu_lab_h2d-401245",
-   "titel": "reichelt: 3D Drucker, Bambu Lab H2D wieder lieferbar",
-   "gruende": [
-    "Wieder lieferbar (vorher: Vorbestellung)"
-   ],
+   "typ": "kampagne",
+   "shop": "Bambu Lab Store (US-Ansicht)",
+   "url": "https://eu.store.bambulab.com",
+   "titel": "Bambu Lab Store (US-Ansicht): 40% Aktion",
+   "text": "40% on kits. VIEW MORE BUY NOW Sale 3D Printers Laser & Crafting AMS Filaments Accessories Maker's Supply Cyber Brick Materials Hot",
+   "prozent": 40,
+   "code": null,
    "produkte": [
     {
-     "name": "3D Drucker, Bambu Lab H2D",
-     "jetzt": "1.399,00 EUR",
-     "vorher": null,
-     "rabatt": null,
-     "bestpreis": "1.399,00 EUR",
+     "name": "Bambu Lab H2D - H2D AMS Combo / Standard",
+     "jetzt": "1.649,00 USD",
+     "vorher": "1.749,00 USD",
+     "rabatt": 6,
+     "bestpreis": "1.599,00 USD",
      "verfuegbar": "ja",
-     "url": "https://www.reichelt.de/de/de/shop/produkt/3d_drucker_bambu_lab_h2d-401245"
+     "url": "https://us.store.bambulab.com/products/h2d?id=581025672340709385"
+    },
+    {
+     "name": "Bambu Lab H2D - H2D AMS Combo / Print More Bundle",
+     "jetzt": "1.905,00 USD",
+     "vorher": "1.999,00 USD",
+     "rabatt": 5,
+     "bestpreis": "1.849,00 USD",
+     "verfuegbar": "ja",
+     "url": "https://us.store.bambulab.com/products/h2d?id=789701328019398658"
+    },
+    {
+     "name": "Bambu Lab H2D - H2D / standard",
+     "jetzt": "1.449,00 USD",
+     "vorher": "1.549,00 USD",
+     "rabatt": 6,
+     "bestpreis": "1.399,00 USD",
+     "verfuegbar": "ja",
+     "url": "https://us.store.bambulab.com/products/h2d?id=581025672340709400"
     }
    ]
   }
@@ -28,27 +46,27 @@
    "produkte": [
     {
      "name": "Bambu Lab H2D - H2D AMS Combo / Standard",
-     "jetzt": "1.599,00 USD",
+     "jetzt": "1.649,00 USD",
      "vorher": "1.749,00 USD",
-     "rabatt": 9,
+     "rabatt": 6,
      "bestpreis": "1.599,00 USD",
      "verfuegbar": "ja",
      "url": "https://us.store.bambulab.com/products/h2d?id=581025672340709385"
     },
     {
      "name": "Bambu Lab H2D - H2D AMS Combo / Print More Bundle",
-     "jetzt": "1.849,00 USD",
+     "jetzt": "1.905,00 USD",
      "vorher": "1.999,00 USD",
-     "rabatt": 8,
+     "rabatt": 5,
      "bestpreis": "1.849,00 USD",
      "verfuegbar": "ja",
      "url": "https://us.store.bambulab.com/products/h2d?id=789701328019398658"
     },
     {
      "name": "Bambu Lab H2D - H2D / standard",
-     "jetzt": "1.399,00 USD",
+     "jetzt": "1.449,00 USD",
      "vorher": "1.549,00 USD",
-     "rabatt": 10,
+     "rabatt": 6,
      "bestpreis": "1.399,00 USD",
      "verfuegbar": "ja",
      "url": "https://us.store.bambulab.com/products/h2d?id=581025672340709400"
@@ -60,7 +78,7 @@
    "produkte": [
     {
      "name": "3D Drucker, Bambu Lab H2D",
-     "jetzt": "1.399,00 EUR",
+     "jetzt": "1.549,00 EUR",
      "vorher": null,
      "rabatt": null,
      "bestpreis": "1.399,00 EUR",
