@@ -1,11 +1,41 @@
 {
  "datum": "2026-12-04",
- "meldungen": [],
+ "meldungen": [
+  {
+   "typ": "ausverkauft",
+   "quelle": "feuertanz-festival.com",
+   "url": "https://www.feuertanz-festival.com/",
+   "titel": "Feuertanz Festival 2027: ausverkauft",
+   "gruende": [
+    "feuertanz-festival.com: \"Euer Eric AUSVERKAUFT!\"",
+    "Termin: 11.06.2027 - 12.06.2027.",
+    "Die Wache laeuft weiter: kommen Karten zurueck in den Verkauf, meldet sie sich wieder."
+   ],
+   "produkte": []
+  },
+  {
+   "typ": "aenderung",
+   "quelle": "feuertanz-festival.com",
+   "url": "https://www.feuertanz-festival.com/tickets.html",
+   "titel": "feuertanz-festival.com: Ticketseite umformuliert",
+   "gruende": [
+    "Auf der Seite hat sich etwas zum Thema Karten geaendert, ohne dass die Wache daraus schon eine Kaufgelegenheit lesen kann.",
+    "+ \"Es werden auch an der Abendkasse keine Tickets mehr erhältlich sein.\"",
+    "+ \"Euer Eric AUSVERKAUFT!\"",
+    "+ \"überspringen Home Programm Tickets Infos Einlassinfos Anfahrt Camping Ritteressen Die Burg Die Museen Mittelalter Markt Festival History Fotos Videos Facebook Instagram TICKETS AUS\"",
+    "- \"Euer Eric Jetzt Ticket sichern!\"",
+    "- \"MWSt.) zuzüglich Versandkosten zum Ticket-Shop Auch dieses Jahr wird es beim Feuertanz Festival Einlassbändchen aus Stoff mit Logoeindruck geben.\"",
+    "- \"Ticket kaufen Für Vorabinfos, neue Acts & mehr:\"",
+    "Bitte selbst nachsehen - vielleicht ist es eine neue Formulierung, die die Wache noch nicht kennt."
+   ],
+   "produkte": []
+  }
+ ],
  "stand": [
   {
    "ausgabe": "2027",
    "termin": "11.06.2027 - 12.06.2027",
-   "karten": "zu haben",
+   "karten": "ausverkauft",
    "quelle": "feuertanz-festival.com",
    "url": "https://www.feuertanz-festival.com/"
   }
