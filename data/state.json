@@ -2,7 +2,7 @@
  "version": 1,
  "shops": {
   "bambulab": {
-   "laeufe": 142,
+   "laeufe": 143,
    "ausfaelle": 0,
    "produkte": {
     "581025672340709385|USD": {
@@ -985,6 +985,13 @@
       },
       {
        "datum": "2026-12-04",
+       "jetzt": 164900,
+       "vorher": 174900,
+       "rabatt": 6,
+       "verfuegbar": "ja"
+      },
+      {
+       "datum": "2026-12-05",
        "jetzt": 164900,
        "vorher": 174900,
        "rabatt": 6,
@@ -2067,6 +2074,13 @@
       },
       {
        "datum": "2026-12-04",
+       "jetzt": 144900,
+       "vorher": 154900,
+       "rabatt": 6,
+       "verfuegbar": "ja"
+      },
+      {
+       "datum": "2026-12-05",
        "jetzt": 144900,
        "vorher": 154900,
        "rabatt": 6,
@@ -3229,6 +3243,13 @@
        "vorher": 199900,
        "rabatt": 5,
        "verfuegbar": "ja"
+      },
+      {
+       "datum": "2026-12-05",
+       "jetzt": 190500,
+       "vorher": 199900,
+       "rabatt": 5,
+       "verfuegbar": "ja"
       }
      ],
      "bestpreis": 184900,
@@ -3327,7 +3348,7 @@
    }
   },
   "reichelt": {
-   "laeufe": 142,
+   "laeufe": 143,
    "ausfaelle": 0,
    "produkte": {
     "https://www.reichelt.de/de/de/shop/produkt/3d_drucker_bambu_lab_h2d-401245#3ddruckerbambulabh2d|EUR": {
@@ -4317,6 +4338,13 @@
       },
       {
        "datum": "2026-12-04",
+       "jetzt": 149900,
+       "vorher": null,
+       "rabatt": null,
+       "verfuegbar": "ja"
+      },
+      {
+       "datum": "2026-12-05",
        "jetzt": 149900,
        "vorher": null,
        "rabatt": null,
@@ -5376,6 +5404,13 @@
        "vorher": null,
        "rabatt": null,
        "verfuegbar": "vorbestellung"
+      },
+      {
+       "datum": "2026-12-05",
+       "jetzt": 169900,
+       "vorher": null,
+       "rabatt": null,
+       "verfuegbar": "vorbestellung"
       }
      ],
      "bestpreis": 159900,
@@ -5471,7 +5506,7 @@
    "kampagnen": {}
   }
  },
- "letzterLauf": "2026-12-05T00:07:16.814Z",
+ "letzterLauf": "2026-12-05T14:39:18.349Z",
  "tiefstpreise": {
   "combo|USD": {
    "klasse": "combo",
