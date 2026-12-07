@@ -1,6 +1,45 @@
 {
- "datum": "2026-12-06",
- "meldungen": [],
+ "datum": "2026-12-07",
+ "meldungen": [
+  {
+   "typ": "kampagne",
+   "shop": "Bambu Lab Store (US-Ansicht)",
+   "url": "https://eu.store.bambulab.com",
+   "titel": "Bambu Lab Store (US-Ansicht): FLASH SALE",
+   "text": "Flash Sale Starts in -- D -- H -- M -- S Up to 40% OFF Motion-Activated Sound and Light Props Kit From $42.00 USD Typical Price: $60.00",
+   "prozent": 40,
+   "code": null,
+   "produkte": [
+    {
+     "name": "Bambu Lab H2D - H2D AMS Combo / Standard",
+     "jetzt": "1.649,00 USD",
+     "vorher": "1.749,00 USD",
+     "rabatt": 6,
+     "bestpreis": "1.599,00 USD",
+     "verfuegbar": "ja",
+     "url": "https://us.store.bambulab.com/products/h2d?id=581025672340709385"
+    },
+    {
+     "name": "Bambu Lab H2D - H2D AMS Combo / Print More Bundle",
+     "jetzt": "1.905,00 USD",
+     "vorher": "1.999,00 USD",
+     "rabatt": 5,
+     "bestpreis": "1.849,00 USD",
+     "verfuegbar": "ja",
+     "url": "https://us.store.bambulab.com/products/h2d?id=789701328019398658"
+    },
+    {
+     "name": "Bambu Lab H2D - H2D / standard",
+     "jetzt": "1.449,00 USD",
+     "vorher": "1.549,00 USD",
+     "rabatt": 6,
+     "bestpreis": "1.399,00 USD",
+     "verfuegbar": "ja",
+     "url": "https://us.store.bambulab.com/products/h2d?id=581025672340709400"
+    }
+   ]
+  }
+ ],
  "uebersicht": [
   {
    "shop": "Bambu Lab Store (US-Ansicht)",
