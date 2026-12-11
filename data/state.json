@@ -2,7 +2,7 @@
  "version": 1,
  "shops": {
   "bambulab": {
-   "laeufe": 154,
+   "laeufe": 155,
    "ausfaelle": 0,
    "produkte": {
     "581025672340709385|USD": {
@@ -1069,6 +1069,13 @@
       },
       {
        "datum": "2026-12-10",
+       "jetzt": 164900,
+       "vorher": 174900,
+       "rabatt": 6,
+       "verfuegbar": "ja"
+      },
+      {
+       "datum": "2026-12-11",
        "jetzt": 164900,
        "vorher": 174900,
        "rabatt": 6,
@@ -2235,6 +2242,13 @@
       },
       {
        "datum": "2026-12-10",
+       "jetzt": 144900,
+       "vorher": 154900,
+       "rabatt": 6,
+       "verfuegbar": "ja"
+      },
+      {
+       "datum": "2026-12-11",
        "jetzt": 144900,
        "vorher": 154900,
        "rabatt": 6,
@@ -3481,6 +3495,13 @@
        "vorher": 199900,
        "rabatt": 5,
        "verfuegbar": "ja"
+      },
+      {
+       "datum": "2026-12-11",
+       "jetzt": 190500,
+       "vorher": 199900,
+       "rabatt": 5,
+       "verfuegbar": "ja"
       }
      ],
      "bestpreis": 184900,
@@ -3574,7 +3595,7 @@
      "code": null,
      "aktion": null,
      "seit": "2026-12-01",
-     "zuletzt": "2026-12-10"
+     "zuletzt": "2026-12-11"
     },
     "flashsale|40": {
      "text": "Flash Sale Starts in -- D -- H -- M -- S Up to 40% OFF Motion-Activated Sound and Light Props Kit From $42.00 USD Typical Price: $60.00",
@@ -3587,7 +3608,7 @@
    }
   },
   "reichelt": {
-   "laeufe": 154,
+   "laeufe": 155,
    "ausfaelle": 0,
    "produkte": {
     "https://www.reichelt.de/de/de/shop/produkt/3d_drucker_bambu_lab_h2d-401245#3ddruckerbambulabh2d|EUR": {
@@ -4661,6 +4682,13 @@
       },
       {
        "datum": "2026-12-10",
+       "jetzt": 149900,
+       "vorher": null,
+       "rabatt": null,
+       "verfuegbar": "ja"
+      },
+      {
+       "datum": "2026-12-11",
        "jetzt": 149900,
        "vorher": null,
        "rabatt": null,
@@ -5804,6 +5832,13 @@
        "vorher": null,
        "rabatt": null,
        "verfuegbar": "vorbestellung"
+      },
+      {
+       "datum": "2026-12-11",
+       "jetzt": 169900,
+       "vorher": null,
+       "rabatt": null,
+       "verfuegbar": "vorbestellung"
       }
      ],
      "bestpreis": 159900,
@@ -5899,7 +5934,7 @@
    "kampagnen": {}
   }
  },
- "letzterLauf": "2026-12-11T08:39:12.396Z",
+ "letzterLauf": "2026-12-11T22:19:16.748Z",
  "tiefstpreise": {
   "combo|USD": {
    "klasse": "combo",
